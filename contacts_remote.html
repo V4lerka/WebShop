@@ -72,16 +72,21 @@
                 <form action="#" method="POST" class="border border-secondary-subtle rounded-3 p-4 shadow-sm bg-white">
                     <div class="mb-3">
                         <label for="Name" class="form-label">Имя</label>
-                        <input type="text" class="form-control" id="Name" name="user_name">
+                        <input type="text" class="form-control" id="Name" name="user_name"
+                               pattern="^[А-Яа-яЁёA-Za-z\s\-]+$"
+                               title="Имя должно содержать только русские или латинские буквы, пробел или дефис"
+                               minlength="2" maxlength="50" required>
                     </div>
                     <label for="exampleInputEmail1" class="form-label">Почта</label>
                     <div class="input-group mb-3">
                         <span class="input-group-text" id="visible-addon">@</span>
-                        <input type="email" class="form-control" id="exampleInputEmail1" name="user_email">
+                        <input type="email" class="form-control" id="exampleInputEmail1" name="user_email"
+                               pattern="^[a-zA-Z0-9._%+\-]+@[a-zA-Z0-9.\-]+\.[a-zA-Z]{2,}$"
+                               title="Введите корректный email в формате name@example.ru" required>
                     </div>
                     <label for="textarea" class="form-label">Сообщение</label>
                     <div class="input-group mb-3">
-                        <textarea class="form-control" id="textarea" name="user_message"></textarea>
+                        <textarea class="form-control" id="textarea" name="user_message" maxlength="1000"></textarea>
                     </div>
                     <button type="submit" class="btn btn-primary">Отправить</button>
                 </form>
