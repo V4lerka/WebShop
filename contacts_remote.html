@@ -72,16 +72,16 @@
                 <form action="#" method="POST" class="border border-secondary-subtle rounded-3 p-4 shadow-sm bg-white">
                     <div class="mb-3">
                         <label for="Name" class="form-label">Имя</label>
-                        <input type="text" class="form-control" id="Name">
+                        <input type="text" class="form-control" id="Name" name="user_name">
                     </div>
                     <label for="exampleInputEmail1" class="form-label">Почта</label>
                     <div class="input-group mb-3">
                         <span class="input-group-text" id="visible-addon">@</span>
-                        <input type="email" class="form-control" id="exampleInputEmail1">
+                        <input type="email" class="form-control" id="exampleInputEmail1" name="user_email">
                     </div>
                     <label for="textarea" class="form-label">Сообщение</label>
                     <div class="input-group mb-3">
-                        <textarea class="form-control" id="textarea"></textarea>
+                        <textarea class="form-control" id="textarea" name="user_message"></textarea>
                     </div>
                     <button type="submit" class="btn btn-primary">Отправить</button>
                 </form>

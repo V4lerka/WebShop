@@ -1,6 +1,5 @@
 from http.server import BaseHTTPRequestHandler, HTTPServer
-
-
+from urllib.parse import parse_qs
 
 hostName = "localhost" # Адрес для доступа по сети
 serverPort = 8080 # Порт для доступа по сети
@@ -17,25 +16,27 @@ class MyServer(BaseHTTPRequestHandler):
         self.send_response(200) # Отправка кода ответа
         self.send_header("Content-type", "text/html") # Отправка типа данных, который будет передаваться
         self.end_headers() # Завершение формирования заголовков ответа
-        self.wfile.write(bytes(self.__open_html("contacts_remote.html"), "utf-8")) # Тело ответа
 
+        with open("contacts_remote.html", "r", encoding="utf-8") as html_file:
+            html_content = html_file.read()
 
-    @staticmethod
-    def __open_html(filename: str) -> str:
-        try:
-            with open(filename, "r", encoding="utf-8") as html_file:
-                html_content = html_file.read()
-        except FileNotFoundError as e:
-            print(f"Ошибка чтения файла: {e}")
-            return ""
-        except UnicodeDecodeError as e:
-            print(f"Ошибка чтения файла: {e}")
-            return ""
-        else:
-            if html_content:
-                return html_content
-            return ""
+        self.wfile.write(bytes(html_content, "utf-8")) # Тело ответа
 
+    def do_POST(self):
+        content_length = int(self.headers.get("Content-Length", 0))
+
+        post_data_bytes = self.rfile.read(content_length)
+        post_data_str = post_data_bytes.decode("utf-8")
+
+        parsed_data = parse_qs(post_data_str)
+        print("Получены данные из формы:", parsed_data)
+
+        self.send_response(200)
+        self.send_header("Content-type", "text/html; charset=utf-8")
+        self.end_headers()
+        self.wfile.write(
+            "<h2>Спасибо! Ваше сообщение отправлено.</h2>".encode("utf-8")
+        )
 
 if __name__ == "__main__":
     # Инициализация веб-сервера, который будет по заданным параметрам в сети
