@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en" xmlns="http://www.w3.org/1999/html">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Каталог</title>
+    <link href="/static/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .icon-white {
+  filter: brightness(0) invert(1);
+}
+        .footer-text {
+    font-size: 16px;
+    color: #555555;
+    white-space: nowrap;
+  }
+
+    </style>
+
+</head>
+<body>
+<div class="d-flex min-vh-100">
+    <!-- Боковое меню -->
+    <nav class="nav nav-pills flex-column bg-dark min-vh-100 p-3 gap-1" style="width: 240px; flex-shrink: 0;">
+        <div class="border-bottom border-secondary pb-1 mb-3">
+            <p class="h4 text-white ms-3 mt-3">
+                <img src="static/images/bootstrap-fill.svg" width="32" height="32" alt=""
+                     class="me-2 align-middle icon-white">
+                <span class="align-middle">Меню</span>
+            </p>
+        </div>
+        <a class="nav-link text-white" href="main-page.html">
+            <img src="static/images/house.svg" alt="" class="me-2 align-middle icon-white">
+            <span class="align-middle">Главная</span>
+        </a>
+        <a class="nav-link active text-white" aria-current="page" href="catalogue.html">
+            <img src="static/images/journal-richtext.svg" alt="" class="me-2 align-middle icon-white">
+            <span class="align-middle">Каталог</span>
+        </a>
+
+        <a class="nav-link text-white" href="category1.html">
+            <img src="static/images/card-list.svg" alt="" class="me-2 align-middle icon-white">
+            <span class="align-middle">Категории</span>
+        </a>
+        <a class="nav-link text-white" href="#">
+            <img src="static/images/cart3.svg" alt="" class="me-2 align-middle icon-white">
+            <span class="align-middle">Заказы</span>
+        </a>
+        <a class="nav-link text-white" href="contacts.html">
+            <img src="static/images/person-circle.svg" alt="" class="me-2 align-middle icon-white">
+            <span class="align-middle">Контакты</span>
+        </a>
+
+        <div class="dropup mt-auto border-top border-secondary pt-1">
+            <button type="button" class="btn bg-transparent border-0 dropdown-toggle w-100 text-white"
+                    data-bs-toggle="dropdown" aria-expanded="false">
+                <img src="static/images/cat.jpg" alt="" width="40" height="40"
+                     class="me-2 rounded-circle object-fit-cover">
+                <span class="fw-semibold">Пользователь</span>
+            </button>
+            <ul class="dropdown-menu dropdown-menu-dark">
+                <li><a class="dropdown-item" href="#">Профиль</a></li>
+                <li><a class="dropdown-item" href="#">Выход</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Заголовок и карточки товаров -->
+    <div class="flex-grow-1 p-4" style="min-width: 0;">
+        <div class="text-center mb-4">
+            <h2 style="margin-top: 24px">Каталог</h2>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 g-4">
+            <div class="col">
+                <div class="card">
+                    <img src="static/images/thumb.png" class="card-img-top" alt="Your content">
+                    <div class="card-body">
+                        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to
+                            additional content. This content is a little bit longer.</p>
+                        <div class="card-footer bg-transparent d-flex justify-content-between align-items-center">
+                            <div class="btn-group " role="group" aria-label="Basic example">
+                                <button type="button" class="btn btn-light border border-secondary-subtle">View</button>
+                                <button type="button" class="btn btn-light border border-secondary-subtle">Edit</button>
+                            </div>
+                            <span class="footer-text">9 mins</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <img src="static/images/thumb.png" class="card-img-top" alt="Your content">
+                    <div class="card-body">
+                        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to
+                            additional content. This content is a little bit longer.</p>
+
+                        <div class="card-footer bg-transparent d-flex justify-content-between align-items-center">
+                            <div class="btn-group " role="group" aria-label="Basic example">
+                                <button type="button" class="btn btn-light border border-secondary-subtle">View</button>
+                                <button type="button" class="btn btn-light border border-secondary-subtle">Edit</button>
+                            </div>
+                            <span class="footer-text">9 mins</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <img src="static/images/thumb.png" class="card-img-top" alt="Your content" style="height:250px, width: 350px">
+                    <div class="card-body">
+                        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to
+                            additional content. This content is a little bit longer.</p>
+                        <div class="card-footer bg-transparent d-flex justify-content-between align-items-center">
+                            <div class="btn-group " role="group" aria-label="Basic example">
+                                <button type="button" class="btn btn-light border border-secondary-subtle">View</button>
+                                <button type="button" class="btn btn-light border border-secondary-subtle">Edit</button>
+                            </div>
+                            <span class="footer-text">9 mins</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card">
+                    <img src="static/images/thumb.png" class="card-img-top" alt="Your content">
+                    <div class="card-body">
+                        <p class="card-text">This is a longer card with supporting text below as a natural lead-in to
+                            additional content. This content is a little bit longer.</p>
+                        <div class="card-footer bg-transparent d-flex justify-content-between align-items-center">
+                            <div class="btn-group " role="group" aria-label="Basic example">
+                                <button type="button" class="btn btn-light border border-secondary-subtle">View</button>
+                                <button type="button" class="btn btn-light border border-secondary-subtle">Edit</button>
+                            </div>
+                            <span class="footer-text">9 mins</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="/static/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
